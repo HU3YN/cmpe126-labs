@@ -1,0 +1,501 @@
+id,username,lastName,firstName,major
+770460628,msouza,Souza,Marco,Computer Engineering
+884785109,lsmith,Smith,Linda,Art
+427524794,cnelson,Nelson,Chidi,Music
+537746927,ssullivan,Sullivan,Sarah,Art
+949620901,ahussein,Hussein,Aisha,Data Science
+580087864,jwalsh,Walsh,Jorge,Data Science
+769310665,lgonzalez4,Gonzalez,Liam,Biology
+819685764,mcosta,Costa,Michael,Nursing
+611417129,itesfaye,Tesfaye,Isabella,Physics
+967840176,dtran,Tran,David,Electrical Engineering
+902467334,jsullivan,Sullivan,Javier,Music
+140129716,cesposito,Esposito,Camila,Software Engineering
+795157660,ihuang,Huang,Ibrahim,Chemistry
+732059850,ahall2,Hall,Andre,History
+381992781,blee,Lee,Bianca,History
+188935436,iwalker,Walker,Isabel,Chemistry
+706831684,mahmed,Ahmed,Maria,Aerospace Engineering
+138034916,mlewis3,Lewis,Min,Economics
+492265272,aseo,Seo,Anthony,Computer Engineering
+552559604,stsai,Tsai,Steven,Nursing
+283956196,kzhang2,Zhang,Koa,Biomedical Engineering
+433577186,rbui2,Bui,Rachel,Data Science
+730255490,jfernandez,Fernandez,Jun,Computer Engineering
+698995799,eperez,Perez,Elena,Business Administration
+719966395,hokafor,Okafor,Hassan,Computer Engineering
+963835219,mlopez3,Lopez,Madison,Civil Engineering
+933803338,jgreen,Green,Jennifer,Undeclared
+637860342,bjung,Jung,Brian,English
+882376103,kjohnson2,Johnson,Khoa,Mathematics
+920249814,mkhan,Khan,Miguel,Civil Engineering
+297514108,ewilson,Wilson,Eric,Data Science
+726859321,lpark3,Park,Ling,Mechanical Engineering
+995116125,mbyrne3,Byrne,Miguel,History
+388965261,bhernandez2,Hernandez,Brandon,Business Administration
+690437235,dalikhan,Ali-Khan,David,Business Administration
+435719977,scosta,Costa,Siobhan,Software Engineering
+678497778,tdavis2,Davis,Tunde,Chemistry
+959916529,ddavis,Davis,Dylan,Computer Science
+571304332,rvo,Vo,Rahul,Computer Science
+795709630,sgreen,Green,Sofia,Physics
+341816622,ywilliams,Williams,Yusuf,Computer Science
+990166246,gmehta,Mehta,Grace,Computer Engineering
+156389509,rsmith2,Smith,Rosa,Economics
+492158035,jhuynh,Huynh,James,Music
+224476020,mmiller3,Miller,Mai,Art
+734713272,mnasser,Nasser,Min-jun,Economics
+556986863,elopez3,Lopez,Emma,Physics
+600211784,vhall,Hall,Vikram,Software Engineering
+560265601,mwalker,Walker,Mary,Psychology
+338735939,hwatanabe,Watanabe,Hao,Electrical Engineering
+996062483,bwilson2,Wilson,Brandon,Computer Science
+416350073,zlee,Lee,Zoe,Aerospace Engineering
+717597817,anasser,Nasser,Abigail,Nursing
+695707309,spatel2,Patel,Sarah,Economics
+472989800,ywilliams2,Williams,Yuki,Computer Engineering
+940179253,sgarcia5,Garcia,Samantha,Computer Science
+493525158,adelossantos,Delos Santos,Amir,Music
+675276752,ajones4,Jones,Anh,Biomedical Engineering
+260352411,ikhan,Khan,Isabella,Computer Science
+819384153,lwalker,Walker,Leilani,English
+188010678,mwalsh,Walsh,Michael,Computer Engineering
+704527853,kvo,Vo,Kofi,Computer Science
+655779690,mking5,King,Melissa,Computer Science
+484169260,llarsen,Larsen,Lily,Biomedical Engineering
+873844395,erodriguez2,Rodriguez,Elena,Biology
+738077600,mkamau,Kamau,Min-jun,Civil Engineering
+791434052,ajohnson7,Johnson,Abigail,Computer Engineering
+352769861,jdang,Dang,Jacob,Aerospace Engineering
+553990280,lbrown2,Brown,Lucia,Mechanical Engineering
+329211966,mgarcia5,Garcia,Michael,Software Engineering
+125360965,abrown7,Brown,Amara,Aerospace Engineering
+363532441,nsmith3,Smith,Natalie,Mathematics
+313057598,jgarcia10,Garcia,Jennifer,Mathematics
+474136269,jguo,Guo,Joshua,Computer Engineering
+880790009,rrodriguez,Rodriguez,Ryan,Chemistry
+253455855,jperez,Perez,James,English
+240309897,madeyemi,Adeyemi,Michael,Art
+473735369,chall2,Hall,Camila,Business Administration
+529464727,ejones2,Jones,Elizabeth,Undeclared
+277830013,msmith5,Smith,Miguel,Electrical Engineering
+979927497,lhuynh,Huynh,Linda,Kinesiology
+215508196,snguyen5,Nguyen,Sean,Software Engineering
+437714749,cseo,Seo,Chloe,Electrical Engineering
+267606559,jjohnson4,Johnson,James,Psychology
+451357989,dhill,Hill,Diego,Biomedical Engineering
+468158236,jsmith8,Smith,Jose,Economics
+869839590,ahuang,Huang,Aiko,Civil Engineering
+648774757,mokoye,Okoye,Marco,Business Administration
+206508533,danderson,Anderson,Duc,Computer Engineering
+982344831,crobinson,Robinson,Chiara,Computer Science
+374360415,jgarcia11,Garcia,Jennifer,Computer Engineering
+686341189,gmendez,Mendez,Gabriela,Art
+624724956,lhuynh2,Huynh,Lukas,Computer Engineering
+796453123,amartinez2,Martinez,Ama,Art
+634694879,naguilar2,Aguilar,Natasha,Computer Science
+252519730,fbrown,Brown,Freya,Art
+287341503,dbrown3,Brown,Daniel,Chemistry
+779927052,ido,Do,Ibrahim,Computer Engineering
+509643306,tgreen2,Green,Tyler,Undeclared
+293290760,nsanchez,Sanchez,Nicole,Chemistry
+903710846,agarcia7,Garcia,Adaeze,Computer Engineering
+328124277,hchang,Chang,Hao,Civil Engineering
+362730976,jallen2,Allen,Justin,Electrical Engineering
+578329306,ngarcia2,Garcia,Noor,Computer Engineering
+590906687,rjohnson2,Johnson,Rebecca,Business Administration
+907162690,ckumar,Kumar,Christopher,Computer Science
+134606928,handerson,Anderson,Hao,Computer Engineering
+353728908,jromero,Romero,Jorge,Aerospace Engineering
+175903905,ataylor3,Taylor,Arjun,Nursing
+340972002,kperez,Perez,Kevin,Computer Engineering
+276864587,jebrahim,Ebrahim,Jonathan,Mechanical Engineering
+860806434,handerson2,Anderson,Huong,Software Engineering
+559620025,lnovak,Novak,Logan,Chemistry
+480638527,rsanchez2,Sanchez,Rahul,Computer Engineering
+195883759,hzhang2,Zhang,Huong,Computer Engineering
+804258133,pmiller2,Miller,Pooja,Business Administration
+490195870,ecarter,Carter,Eric,Music
+427536544,sle,Le,Sarah,Mathematics
+253463872,jbecker,Becker,Justin,Software Engineering
+757210763,jbrown3,Brown,Jorge,Civil Engineering
+108890035,mwalker2,Walker,Mia,Computer Science
+503382153,tkang,Kang,Tariq,Biomedical Engineering
+656195140,ssingh,Singh,Sakura,Biology
+457859664,rdesai,Desai,Ryan,Kinesiology
+856187430,boliveira,Oliveira,Brandon,Physics
+155860057,lmueller,Mueller,Linh,Art
+560008375,ssmith6,Smith,Sanjay,Physics
+208593538,xbrown2,Brown,Xin,Software Engineering
+248156721,epetrov,Petrov,Elena,Economics
+361476151,hjones2,Jones,Hannah,Computer Engineering
+902700618,jbrown4,Brown,Joshua,Kinesiology
+279400399,ejones3,Jones,Eric,Civil Engineering
+572900891,lrahman,Rahman,Layla,Computer Engineering
+488602282,cflores,Flores,Christopher,Physics
+786832231,jlee5,Lee,Jonas,Biology
+725996302,amartin2,Martin,Arjun,Software Engineering
+555804610,jcruz,Cruz,Ji-ho,Mechanical Engineering
+578445623,jrusso,Russo,Jie,History
+118042099,mroberts,Roberts,Megan,Biomedical Engineering
+563408586,lzhao,Zhao,Linda,Music
+529296017,oharris,Harris,Olivia,Software Engineering
+322912636,mjones4,Jones,Megan,Psychology
+588636116,anguyen3,Nguyen,Anh,Economics
+684888517,ssmith7,Smith,Sakura,Computer Engineering
+534964649,swilson2,Wilson,Sarah,Undeclared
+989013492,dsingh,Singh,David,Computer Engineering
+604177254,dbaker,Baker,David,Biomedical Engineering
+995539949,ijones2,Jones,Isabella,Electrical Engineering
+513590877,azhang,Zhang,Andrew,Civil Engineering
+125311998,mnovak,Novak,Maria,Kinesiology
+849272304,ajohnson8,Johnson,Aoife,Biomedical Engineering
+477877131,emartin,Martin,Elena,Mechanical Engineering
+262020175,emartinez2,Martinez,Emily,Music
+121757777,anasser2,Nasser,Andrew,Software Engineering
+691737609,mgarcia6,Garcia,Michael,Biology
+793610086,ldelacruz,De La Cruz,Linda,Computer Engineering
+991919084,jobrien,O'Brien,Jonathan,Biomedical Engineering
+489055832,lbui,Bui,Lauren,Nursing
+809488526,akang2,Kang,Aoife,Electrical Engineering
+952330952,ndelossantos,Delos Santos,Ngozi,Aerospace Engineering
+519095400,hmehta,Mehta,Hannah,Mathematics
+174866268,aobrien,O'Brien,Alejandro,Computer Engineering
+210493933,jcastillo,Castillo,Joshua,Music
+150549476,ahwang2,Hwang,Anthony,English
+475740452,rwright,Wright,Ryan,English
+464812376,ssmith8,Smith,Sanjay,Civil Engineering
+202083045,gwu,Wu,Giulia,Data Science
+347264771,dyu,Yu,Diya,Undeclared
+641103396,igarcia6,Garcia,Ingrid,Computer Engineering
+542267334,lmartinez2,Martinez,Linda,Electrical Engineering
+283243510,jmartin,Martin,Juan,Data Science
+689544133,frodriguez,Rodriguez,Fatima,Physics
+814665143,jtorres2,Torres,Jonathan,English
+253652788,sgarcia6,Garcia,Sofia,Civil Engineering
+820899955,jandersson,Andersson,Jun,Computer Engineering
+974666862,sabebe,Abebe,Seo-yeon,Software Engineering
+656905229,iclark,Clark,Ivan,Software Engineering
+874269721,ghill,Hill,Giulia,Software Engineering
+373363989,onakamura,Nakamura,Olivia,Software Engineering
+547508151,nmiller,Miller,Ngozi,Aerospace Engineering
+225573747,smedina,Medina,Samantha,Biomedical Engineering
+352536320,vpatel,Patel,Vikram,Physics
+736034651,jtran3,Tran,Jacob,Computer Science
+362215655,htsai,Tsai,Hannah,Mechanical Engineering
+778492604,edang,Dang,Erik,Physics
+970322566,jwilliams,Williams,Justin,Data Science
+546497660,eroberts,Roberts,Elizabeth,Computer Engineering
+818361875,anguyen4,Nguyen,Abigail,Data Science
+131020879,mking6,King,Mason,Biomedical Engineering
+868780554,lgarcia5,Garcia,Lars,Computer Science
+308456255,djohnson2,Johnson,Divya,Chemistry
+488437471,jyoung2,Young,Jose,Data Science
+997322809,pjohansson,Johansson,Pooja,Computer Engineering
+848957867,lgarcia6,Garcia,Linh,Computer Science
+963399563,nsanchez2,Sanchez,Neha,Biomedical Engineering
+910925026,omiller,Miller,Omar,Aerospace Engineering
+124779161,mbecker2,Becker,Mary,Mathematics
+576647597,tnelson,Nelson,Tuan,Biology
+716003036,htesfaye,Tesfaye,Ha-eun,Civil Engineering
+880147030,dchoi,Choi,Daniel,Biomedical Engineering
+467473389,bfu,Fu,Brandon,Civil Engineering
+190381173,igarcia7,Garcia,Isabella,Civil Engineering
+151385364,mperez2,Perez,Melissa,Software Engineering
+560201273,myip,Yip,Mateo,Mechanical Engineering
+873596195,odelacruz,De La Cruz,Olivia,Chemistry
+399245160,jkowalski,Kowalski,Jonathan,History
+509852469,csilva,Silva,Christopher,Kinesiology
+515167090,sperez2,Perez,Steven,Computer Science
+534175016,mdo2,Do,Mary,Electrical Engineering
+116983862,mnelson2,Nelson,Matthew,Data Science
+127966385,llarsen2,Larsen,Lauren,Electrical Engineering
+440266515,jvargas,Vargas,Joshua,Software Engineering
+610842169,ssouza,Souza,Sarah,Computer Engineering
+780695952,fyang,Yang,Fatima,Business Administration
+558046021,kaguilar,Aguilar,Kofi,Biology
+239075614,jrodriguez3,Rodriguez,Jun,Computer Science
+485558685,mzhao,Zhao,Mia,Economics
+928463853,sking,King,Sophia,Computer Science
+141754356,ibaker,Baker,Ibrahim,Psychology
+209670113,zduong,Duong,Zofia,Electrical Engineering
+215527260,drobinson2,Robinson,Diya,Computer Engineering
+555428214,dmueller,Mueller,Dylan,Nursing
+564293364,ayoung,Young,Andrew,Civil Engineering
+432011210,scheung,Cheung,Sophia,Nursing
+123558502,mpatel,Patel,Mary,Aerospace Engineering
+899001910,hnguyen,Nguyen,Huong,Biomedical Engineering
+800669373,mwong2,Wong,Megan,Psychology
+501890678,mpham2,Pham,Mason,Computer Science
+683215808,bseo,Seo,Brian,Computer Engineering
+342404250,asouza,Souza,Amanda,Computer Science
+840025484,jlee6,Lee,Jonas,Electrical Engineering
+392764748,tzhao,Zhao,Tariq,Mathematics
+923671640,owilliams,Williams,Olivia,Physics
+278352142,pnguyen,Nguyen,Paula,Biomedical Engineering
+530969867,ljones2,Jones,Linda,Civil Engineering
+172624636,dchang2,Chang,Daniel,Economics
+270331281,tvillanueva,Villanueva,Tariq,Biology
+125038853,aokafor2,Okafor,Alexander,Kinesiology
+549957308,randerson2,Anderson,Rachel,Biomedical Engineering
+858066064,hnguyen2,Nguyen,Ha-eun,Computer Science
+288086971,tnelson2,Nelson,Thao,Computer Engineering
+269131159,jramirez2,Ramirez,James,Art
+734798773,mdelossantos2,Delos Santos,Mei,Art
+787886834,tking,King,Thao,Mechanical Engineering
+775140886,snakamura,Nakamura,Sara,Computer Science
+991523964,msouza2,Souza,Minh,Computer Engineering
+114391530,jnguyen4,Nguyen,Jacob,Data Science
+967194153,thernandez,Hernandez,Tariq,Mechanical Engineering
+403569319,hvo,Vo,Hannah,Kinesiology
+536864174,ataylor4,Taylor,Andrew,Software Engineering
+199619920,mmwangi,Mwangi,Mary,Music
+894211496,npham,Pham,Nathan,Psychology
+443052169,ysullivan,Sullivan,Yusuf,Computer Engineering
+347385796,kwilson,Wilson,Kofi,Biomedical Engineering
+268657020,mhu,Hu,Matthew,Aerospace Engineering
+885099934,swilson3,Wilson,Sofia,Physics
+471772570,mbrown4,Brown,Mai,Computer Science
+511021505,ischmidt,Schmidt,Isabella,Art
+257615693,jjohnson5,Johnson,Jorge,Economics
+799111431,jwhite2,White,Jason,Chemistry
+728834665,acho,Cho,Amara,Civil Engineering
+991896523,mpham3,Pham,Mateo,Mechanical Engineering
+750132525,hthomas,Thomas,Hannah,Biology
+989521605,imedina,Medina,Ibrahim,Mathematics
+709813934,brodriguez,Rodriguez,Brandon,Computer Science
+440548828,nsmith4,Smith,Natalie,Civil Engineering
+981147468,cwalsh,Walsh,Christopher,Aerospace Engineering
+805188968,sgarcia7,Garcia,Sara,Kinesiology
+522640349,rmiller,Miller,Rosa,Economics
+968608987,mnguyen3,Nguyen,Matthew,Software Engineering
+240192092,srodriguez,Rodriguez,Sofia,Civil Engineering
+244474009,inowak,Nowak,Isabella,Data Science
+919363665,kshah,Shah,Kevin,Software Engineering
+794682230,agarcia8,Garcia,Ashley,Physics
+763651269,srobinson2,Robinson,Samantha,Mechanical Engineering
+627729728,stsai2,Tsai,Stephanie,Undeclared
+505718649,atorres2,Torres,Abigail,Aerospace Engineering
+323864096,mwright3,Wright,Miguel,Psychology
+744614491,avillanueva2,Villanueva,Aiden,Software Engineering
+409565780,abaker3,Baker,Aditya,Computer Engineering
+589474683,gjackson,Jackson,Grace,Software Engineering
+957429891,snguyen6,Nguyen,Sarah,Biomedical Engineering
+588432002,mnguyen4,Nguyen,Mary,Aerospace Engineering
+320186748,hbaker,Baker,Huong,Nursing
+348015658,abrown8,Brown,Andre,History
+640309451,mjones5,Jones,Malia,Mechanical Engineering
+293364211,mduong,Duong,Mary,Software Engineering
+839344070,yjohnson,Johnson,Yuki,Nursing
+800153786,kdavis3,Davis,Kevin,Art
+468285366,acastillo,Castillo,Anthony,Art
+998999755,sthompson,Thompson,Sarah,Mechanical Engineering
+407709137,djang,Jang,Daniel,Computer Engineering
+196065046,ctanaka,Tanaka,Chiara,Kinesiology
+609183210,lsingh,Singh,Lars,Computer Science
+587212580,tmiller2,Miller,Thao,Biology
+855852176,jjohnson6,Johnson,James,Mechanical Engineering
+918367365,enasser,Nasser,Emma,Economics
+262781214,zmwangi,Mwangi,Zofia,Data Science
+155968522,lnguyen3,Nguyen,Lily,Chemistry
+659742655,jwhite3,White,Joshua,Biomedical Engineering
+731751888,ndavis2,Davis,Natalie,Undeclared
+829708190,srivera,Rivera,Siobhan,Aerospace Engineering
+956703194,djones3,Jones,Daniel,Music
+178657307,sgarcia8,Garcia,Sakura,Computer Science
+159061213,jmoreno,Moreno,Jonas,Aerospace Engineering
+804987294,jmwangi,Mwangi,Jacob,Economics
+146076738,ykim,Kim,Yi,Music
+582900412,cjimenez,Jimenez,Camila,Computer Engineering
+925068698,lperez,Perez,Lucas,Chemistry
+992726884,jmorales,Morales,Jennifer,Nursing
+908896980,jcho,Cho,Juan,Physics
+791262456,zrao,Rao,Zofia,Biomedical Engineering
+671605065,kramos,Ramos,Kwame,Electrical Engineering
+595303922,gdavis,Davis,Grace,Computer Science
+796099680,sgarcia9,Garcia,Sean,Computer Engineering
+784096303,jnguyen5,Nguyen,James,Civil Engineering
+652486420,smwangi,Mwangi,Samantha,Mathematics
+931127388,egarcia2,Garcia,Elizabeth,Data Science
+797877107,drodriguez,Rodriguez,Daniela,Software Engineering
+916295091,mthompson3,Thompson,Mai,Computer Engineering
+404155927,lchoi2,Choi,Lucas,Business Administration
+154276875,ysmith3,Smith,Yan,Software Engineering
+200798602,lwalsh,Walsh,Ling,Data Science
+159538450,thernandez2,Hernandez,Tariq,Computer Engineering
+358500113,tnguyen4,Nguyen,Thao,Music
+799703014,chall3,Hall,Carlos,Aerospace Engineering
+714516608,mpham4,Pham,Mei,History
+306442586,ydelacruz,De La Cruz,Yi,History
+111737763,sadeyemi,Adeyemi,Sakura,Data Science
+518798850,ysanchez,Sanchez,Yasmin,English
+428972619,lnguyen4,Nguyen,Leilani,Business Administration
+925297545,jnovak,Novak,Joshua,Civil Engineering
+214660020,dali,Ali,Daniel,Chemistry
+172243243,mtorres2,Torres,Malia,Art
+547077055,zramos,Ramos,Zofia,Computer Engineering
+250490926,tbui,Bui,Tyler,Economics
+338216290,sbui,Bui,Steven,Psychology
+126329192,asorensen,Sorensen,Andrew,Computer Science
+978125576,mli,Li,Melissa,English
+770519184,jrobinson,Robinson,Jessica,Electrical Engineering
+137927941,adesai2,Desai,Adaeze,Computer Science
+271279999,jbecker2,Becker,Jessica,Computer Science
+365436284,miyer,Iyer,Mai,Data Science
+857739781,landerson2,Anderson,Liam,Civil Engineering
+236242977,saguilar,Aguilar,Samir,Software Engineering
+775596289,sjohnson3,Johnson,Sarah,Software Engineering
+785025006,kbaker,Baker,Kevin,Software Engineering
+832356697,whassan,Hassan,Wei,Aerospace Engineering
+217864630,sgarcia10,Garcia,Sofia,Civil Engineering
+983658440,lortiz,Ortiz,Lily,Chemistry
+618990842,lrahman2,Rahman,Linh,Software Engineering
+757803899,lkuo,Kuo,Lena,Art
+262609830,mkang3,Kang,Matthew,Physics
+305747857,dlopez,Lopez,Duc,Civil Engineering
+157633488,lyang,Yang,Ling,Mechanical Engineering
+289085332,rivanov,Ivanov,Ryan,English
+938108966,lzhou2,Zhou,Layla,Business Administration
+522697493,frossi,Rossi,Freya,Music
+501184385,pramirez2,Ramirez,Pawel,Nursing
+291955446,jgarcia12,Garcia,Jose,Data Science
+203718272,bgonzalez,Gonzalez,Brian,Computer Science
+447801534,kpham,Pham,Kenji,Software Engineering
+225826664,nperez,Perez,Nathan,Biology
+904265899,cnelson2,Nelson,Christopher,Biomedical Engineering
+714811162,zrobinson,Robinson,Zainab,Electrical Engineering
+733469552,ldang3,Dang,Lars,Business Administration
+996592093,dmendoza2,Mendoza,Duc,Chemistry
+854383090,kyoon,Yoon,Kwame,Chemistry
+807194883,sdavis3,Davis,Sanjay,Computer Science
+863584099,dtorres,Torres,Daniela,Biology
+435187948,jgonzalez3,Gonzalez,Joshua,Undeclared
+518641234,dmiller3,Miller,Dylan,Software Engineering
+828221770,esmith2,Smith,Eric,Mechanical Engineering
+565769997,awhite3,White,Aarav,Economics
+293404626,shan,Han,Sofia,Mechanical Engineering
+975025582,hbaker2,Baker,Ha-eun,Computer Engineering
+875355462,hjohnson,Johnson,Hannah,Computer Engineering
+827325908,aivanov,Ivanov,Andrew,Music
+352734318,cnguyen3,Nguyen,Chidi,Data Science
+636867674,drodriguez2,Rodriguez,Daniela,Chemistry
+471444776,asorensen2,Sorensen,Ashley,Music
+401851542,sjohnson4,Johnson,Steven,Data Science
+981159750,llee,Lee,Luca,Physics
+841094844,plopez,Lopez,Priya,Software Engineering
+634159307,jthomas5,Thomas,James,Music
+258842099,smartinez2,Martinez,Sanjay,Data Science
+780840000,treyes,Reyes,Trang,Biomedical Engineering
+264736943,cpetrov,Petrov,Chidi,Biology
+359326252,rdo,Do,Rachel,Computer Science
+467042826,cferrari,Ferrari,Camila,Computer Science
+173320671,ajohnson9,Johnson,Adam,Aerospace Engineering
+230380329,ahall3,Hall,Alexander,Electrical Engineering
+824271346,awilliams3,Williams,Aisha,Aerospace Engineering
+606238457,escott2,Scott,Emily,Biomedical Engineering
+392040112,nrao,Rao,Nicole,Computer Science
+809193674,mjohnson7,Johnson,Mary,Data Science
+489851209,mlee,Lee,Min,Computer Engineering
+989742192,jtorres3,Torres,James,Computer Science
+783379105,ahansen,Hansen,Ama,Undeclared
+769950592,ldiallo,Diallo,Luis,Civil Engineering
+291858836,jnguyen6,Nguyen,Jason,Computer Science
+376298486,dryan,Ryan,Diya,Data Science
+684396589,vmartinez2,Martinez,Vikram,Biology
+969053291,jyoon2,Yoon,Ji-ho,Music
+550876513,enguyen3,Nguyen,Elena,Art
+752979780,jramos2,Ramos,James,Civil Engineering
+978089423,dfernandez,Fernandez,Dmitri,Software Engineering
+320243397,lcohen,Cohen,Linda,Mechanical Engineering
+319715552,mgarcia7,Garcia,Mateo,Electrical Engineering
+146778249,achoi,Choi,Anthony,Art
+788404346,mjackson2,Jackson,Madison,Software Engineering
+127724450,dwilliams2,Williams,Diego,Data Science
+532398243,bcarter2,Carter,Brian,Computer Engineering
+626229925,eho2,Ho,Elena,Biology
+854701005,crivera,Rivera,Camila,Computer Science
+458650741,lcohen2,Cohen,Linda,Art
+378712488,amoreno,Moreno,Aaron,Software Engineering
+600761218,mdesai3,Desai,Matthew,Computer Engineering
+462766013,aduong3,Duong,Ahmed,Computer Science
+344294330,avanderberg2,Van Der Berg,Ana,Software Engineering
+463787370,llee2,Lee,Logan,Software Engineering
+953327406,mngo,Ngo,Mei,Computer Science
+165134445,rduong,Duong,Rebecca,Business Administration
+124731391,lhall2,Hall,Liam,Software Engineering
+762689999,lgarcia7,Garcia,Liam,Data Science
+287014159,flevi,Levi,Freya,Business Administration
+530745134,lle2,Le,Lucia,History
+703843419,awatanabe2,Watanabe,Adam,Electrical Engineering
+114690225,lliu2,Liu,Lucas,Computer Engineering
+161856299,ahwang3,Hwang,Amanda,Nursing
+762771173,lalvarez2,Alvarez,Lily,Kinesiology
+966556296,snielsen,Nielsen,Seo-yeon,Mechanical Engineering
+915903902,ljohnson,Johnson,Lauren,Biology
+745967799,asong2,Song,Ana,Computer Engineering
+374247282,mleung,Leung,Mary,Computer Science
+797185727,vtran,Tran,Valentina,Psychology
+850395882,jlewis3,Lewis,Jessica,Biology
+316674403,nharris2,Harris,Neha,Biomedical Engineering
+643947072,erao,Rao,Emeka,Undeclared
+935377596,msouza3,Souza,Melissa,Economics
+598906904,tnakamura,Nakamura,Tariq,Chemistry
+880545397,msanchez2,Sanchez,Michael,Business Administration
+668147103,ekelly2,Kelly,Emeka,Kinesiology
+801374229,lsanchez,Sanchez,Liam,Mathematics
+752904355,dthompson3,Thompson,Daniela,Mechanical Engineering
+204885800,msmith6,Smith,Michael,Aerospace Engineering
+801631855,fwilliams,Williams,Freya,Computer Engineering
+172159837,djohnson3,Johnson,Divya,Nursing
+794330370,jali,Ali,Jason,Business Administration
+444958597,dmehta,Mehta,Diego,Mathematics
+486511770,jnguyen7,Nguyen,James,Kinesiology
+364937768,ekamau,Kamau,Ethan,Computer Science
+623461675,dsmith2,Smith,Daniel,Data Science
+219373485,kobrien,O'Brien,Kai,Computer Science
+314847125,dalvarez,Alvarez,Diya,English
+904402128,rfischer,Fischer,Rachel,Undeclared
+727115236,njang,Jang,Noah,Chemistry
+493219247,mjohnson8,Johnson,Mary,Mechanical Engineering
+289162055,ksharma,Sharma,Kwame,Electrical Engineering
+710092861,lschmidt,Schmidt,Logan,Software Engineering
+491975382,dgreen,Green,David,Mechanical Engineering
+720883347,ogarcia,Garcia,Olivia,Computer Engineering
+616624114,bfriedman,Friedman,Brandon,Computer Engineering
+388468407,randerson3,Anderson,Rafael,Undeclared
+276450098,mly2,Ly,Mei,Computer Engineering
+471742897,jali2,Ali,Jessica,Civil Engineering
+364562709,jmendez2,Mendez,Jorge,Biomedical Engineering
+979497057,lrobinson,Robinson,Linda,Software Engineering
+914689213,owilliams2,Williams,Omar,Computer Engineering
+974702091,lmendez,Mendez,Lena,Civil Engineering
+978784316,mho2,Ho,Megan,Software Engineering
+279015210,dwilliams3,Williams,Daniel,Computer Science
+258992066,eoliveira2,Oliveira,Elena,Mathematics
+948337330,dnelson,Nelson,David,Civil Engineering
+733326994,jpham,Pham,James,Data Science
+558808807,ajang3,Jang,Aisha,Computer Engineering
+854180079,jhuynh2,Huynh,James,Software Engineering
+292579187,mnguyen5,Nguyen,Mei,Computer Engineering
+521868283,jjones4,Jones,James,History
+517063792,nahn,Ahn,Nicole,Kinesiology
+352872729,mgarcia8,Garcia,Mateo,Computer Engineering
+689855840,ebautista2,Bautista,Eric,Economics
+462745004,jtorres4,Torres,Jessica,Computer Engineering
+841295999,khassan,Hassan,Kofi,Software Engineering
+890374993,eesposito2,Esposito,Emma,Kinesiology
+547989319,alee3,Lee,Andrew,Nursing
+809785957,amurphy,Murphy,Aditya,Kinesiology
+913449723,dsantos,Santos,Daniela,Computer Science
+109988391,jfu,Fu,James,Computer Engineering
+125643562,ashah,Shah,Aisha,Music
+819157083,dyoung2,Young,Daniel,Computer Engineering
+701746948,svanderberg,Van Der Berg,Sakura,Kinesiology
+556398333,dcho,Cho,Dylan,Computer Science
+566935500,nly,Ly,Natalie,Civil Engineering
+103366341,aadams,Adams,Anthony,Kinesiology
+215120376,landerson3,Anderson,Lucia,Civil Engineering
+865036010,jlopez2,Lopez,Jessica,History
+975270029,rbui3,Bui,Rebecca,Electrical Engineering
+889294196,rvo2,Vo,Rafael,Computer Engineering
+198585200,jsingh3,Singh,Jennifer,Computer Engineering

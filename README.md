@@ -9,6 +9,7 @@ C++ labs from CMPE 126 (classes, templates and data structures), Aug to Dec 2026
 | [lab4-linked-lists-faro-shuffle](lab4-linked-lists-faro-shuffle) | A templated linked list and a Faro shuffle simulator |
 | [lab5-recursion](lab5-recursion) | Recursion, memoized Fibonacci and a linked-list merge sort |
 | [lab6-stacks-queues-deques](lab6-stacks-queues-deques) | Queue, stack and deque built on arrays |
+| [lab7-hash-tables](lab7-hash-tables) | Hash table with linear probing, deleted-bucket reuse and probe-count experiments |
 | [lab8-binary-search-trees](lab8-binary-search-trees) | Binary tree, binary search tree and a building-name autocomplete |
 | [lab9-heaps-graphs-dijkstra](lab9-heaps-graphs-dijkstra) | Min-heap, weighted graph and Dijkstra for campus walking routes |
 
