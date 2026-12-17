@@ -4,6 +4,4 @@ A templated `LinkedList<T>` with a copy constructor, append and equality. A 52-c
 
 Result: out-shuffles restore the deck in 8 shuffles and in-shuffles take 52.
 
-AI gave hints on the merge, shuffle and counting helpers while I worked out the logic and wrote the code.
-
 `card.h` (the Card, Suit and Rank types) was provided by the course for this lab. I wrote the rest.
